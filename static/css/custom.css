@@ -20,3 +20,44 @@
     max-width: calc(100% - 200px);
   }
 }
+
+/* Markdown tables: the theme has no table styles, and .wrapper overflow:hidden
+   otherwise clips extra columns. Scroll the table, not the whole article. */
+.article-content .table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1em 0 1.75em;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-family: Lato, "Noto Sans", "DejaVu Sans", sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.article-content th,
+.article-content td {
+  border: 1px solid #e5e5e5;
+  padding: 0.4em 0.55em;
+  vertical-align: top;
+}
+
+.article-content th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+.article-content tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+@media (max-width: 600px) {
+  .article-content th,
+  .article-content td {
+    padding: 0.35em 0.3em;
+  }
+}
