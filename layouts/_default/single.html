@@ -29,7 +29,7 @@
     {{ end }}
 
     <div class="article-content">
-      {{ .Content | replaceRE "<table>" "<div class=\"table-wrap\"><table>" | replaceRE "</table>" "</table></div>" | safeHTML }}
+      {{ .Content }}
 
       {{ if .Params.canonical_url }}
         {{ $url := urls.Parse .Params.canonical_url }}
