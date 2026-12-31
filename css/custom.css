@@ -20,3 +20,26 @@
     max-width: calc(100% - 200px);
   }
 }
+
+/* Article tables (the agent-to-agent comparison grid). Lithium has no
+   table styles; .wrapper overflow:hidden would clip wide columns. */
+.article-content table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82em;
+  line-height: 1.4;
+  margin: 1em 0 1.5em;
+}
+.article-content th,
+.article-content td {
+  border: 1px solid #ddd;
+  padding: 0.35em 0.55em;
+  vertical-align: top;
+  text-align: left;
+}
+.article-content thead th {
+  background: #f5f5f5;
+  white-space: nowrap;
+}
